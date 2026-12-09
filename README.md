@@ -16,10 +16,8 @@ The site is a front-end prototype. It does not connect to a traffic feed, datase
 
 Open `index.html` in a browser. The site uses plain HTML, CSS, and JavaScript and has no build step or external runtime dependencies.
 
-## Enable GitHub Pages
+## GitHub Pages deployment
 
-The files are ready to publish from the root of `main`. Enable Pages once in [repository settings](https://github.com/hubcloud977-Art/Personal-Project-/settings/pages):
+GitHub Pages is configured to deploy with GitHub Actions. The workflow in `.github/workflows/pages.yml` publishes the repository root whenever changes are pushed to `main`. To verify the setup, visit [repository Actions](https://github.com/hubcloud977-Art/Personal-Project-/actions).
 
-1. Under **Build and deployment**, choose **Deploy from a branch**.
-2. Select branch **main** and folder **/(root)**, then save.
-3. Wait for the first deployment; later commits pushed to `main` publish automatically.
+The first deployment may take a few minutes. Subsequent commits pushed to `main` publish automatically.
