@@ -2,7 +2,9 @@
 
 Personal project by Mahipal Reddy. This repository contains a responsive, single-page project showcase describing an AI traffic-prediction concept, its proposed machine-learning workflow, architecture, model options, evaluation plan, and a rule-based interactive demonstration.
 
-## Live site
+## Site URL
+
+Once GitHub Pages is enabled, the site will be available at:
 
 https://hubcloud977-art.github.io/Personal-Project-/
 
@@ -14,6 +16,10 @@ The site is a front-end prototype. It does not connect to a traffic feed, datase
 
 Open `index.html` in a browser. The site uses plain HTML, CSS, and JavaScript and has no build step or external runtime dependencies.
 
-## GitHub Pages
+## Enable GitHub Pages
 
-The site is published from the root of the `main` branch. To update it, commit and push changes to `main`; GitHub Pages will deploy the updated files.
+The files are ready to publish from the root of `main`. Enable Pages once in [repository settings](https://github.com/hubcloud977-Art/Personal-Project-/settings/pages):
+
+1. Under **Build and deployment**, choose **Deploy from a branch**.
+2. Select branch **main** and folder **/(root)**, then save.
+3. Wait for the first deployment; later commits pushed to `main` publish automatically.
